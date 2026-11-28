@@ -1,3 +1,28 @@
+<div align="center">
+
+# UyConvert Pro — Binary-Safe, Client-Side Universal File Converter
+
+**100% client-side, offline-capable universal file converter for images, audio, video, `.drawio`/`.io` diagrams, Office documents, and structured data — built on true binary transcoding.**
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-universal--converter--liard.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://universal-converter-liard.vercel.app)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![TypeScript](https://img.shields.io/badge/TypeScript-React%2019%20%2F%20Vite-3178c6?style=flat-square&logo=typescript&logoColor=white)](package.json)
+[![Client-Side](https://img.shields.io/badge/Architecture-100%25%20Client--Side%20%2F%20Offline-10b981?style=flat-square)](https://universal-converter-liard.vercel.app)
+[![Last Commit](https://img.shields.io/github/last-commit/wwm100107-creator/omniconvert-pro?style=flat-square&color=8b5cf6)](https://github.com/wwm100107-creator/omniconvert-pro/commits/main)
+
+*English Executive Overview below · Full Vietnamese technical documentation follows after the divider.*
+
+</div>
+
+## Overview & Key Highlights
+
+- **True Binary Transcoding (No Fake Renaming):** Decodes source files in memory into raw pixel buffers, Float32 PCM audio, document ASTs, or workbook cells and re-encodes compliant headers (54-byte BMP, `ICONDIR` ICO, RIFF WAV, 192kbps LameJS MP3, jsPDF, SheetJS, Mammoth.js).
+- **Dynamic Conversion Matrix (`conversion-matrix.ts`):** Validates source extensions and renders only semantically valid, encoder-backed target formats — preventing corrupted outputs on unsupported files.
+- **Broad Format Coverage Including `.drawio` / `.io`:** Converts Images, Audio, Video (audio extraction & GIF/WebM), Spreadsheets & Data (`XLSX`/`CSV`/`JSON`/`XML`/`YAML`), Word docs, and Draw.io mxCell XML diagrams to SVG/PNG/PDF/HTML with one-click batch `.ZIP` export.
+- **Zero-Upload Privacy & Offline Support:** Runs entirely inside the browser (React 19 + TypeScript + Vite 8 + Tailwind CSS v4) with no server upload size limits.
+
+---
+
 # UyConvert Pro - Bộ Chuyển Đổi Tệp Đa Định Dạng Uy Tín | By Uy
 
 > **Công cụ web vạn năng của Uy hỗ trợ chuyển đổi tất cả các định dạng tệp (Ảnh, Video, Âm thanh, Sơ đồ .IO/.DRAWIO, Tài liệu Word, Bảng tính Excel, Dữ liệu có cấu trúc & Nén) với cơ chế bảo toàn tính toàn vẹn 100%, tuyệt đối không làm hỏng cấu trúc tệp.**
